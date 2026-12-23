@@ -1,7 +1,6 @@
-import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { QRCodeSVG } from 'qrcode.react';
-import { Check, Copy, ExternalLink, Printer } from 'lucide-react';
+import { ExternalLink, Printer } from 'lucide-react';
 import { OrinytOwlLogo } from '@/src/components/OrinytOwlLogo';
 import { RestaurantLogoMark } from '@/src/components/RestaurantLogoMark';
 import { useDemoStore } from '@/src/context/DemoStoreContext';
@@ -12,7 +11,6 @@ interface QrTentPageProps {
 
 export function QrTentPage({ onOpenCustomerView }: QrTentPageProps) {
   const { activeRestaurant, authenticatedRestaurant } = useDemoStore();
-  const [copied, setCopied] = useState(false);
 
   const restaurant = authenticatedRestaurant ?? activeRestaurant;
 
@@ -29,16 +27,6 @@ export function QrTentPage({ onOpenCustomerView }: QrTentPageProps) {
   const scanUrl = `${origin}/r/${restaurant.slug}`;
   const firstStep = restaurant.streakSteps[0];
   const lastStep = restaurant.streakSteps[restaurant.streakSteps.length - 1];
-
-  const handleCopy = async () => {
-    try {
-      await navigator.clipboard.writeText(scanUrl);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
-    } catch {
-      // Clipboard API may be blocked in restricted iframes.
-    }
-  };
 
   return (
     <div className="min-h-screen bg-[#0B0B0D] text-[#F5F4F0] pt-18 sm:pt-20 pb-14 px-3.5 sm:px-6">
@@ -102,10 +90,6 @@ export function QrTentPage({ onOpenCustomerView }: QrTentPageProps) {
                 ? ` · Visit ${lastStep.step}: ${lastStep.reward}`
                 : ''}
             </p>
-
-            <div className="mt-6 pt-4 border-t border-white/10">
-              <p className="font-mono text-[11px] text-[#9E9A90] break-all">{scanUrl}</p>
-            </div>
           </motion.div>
 
           {/* Actions & Active Reward Ladder */}
@@ -126,24 +110,6 @@ export function QrTentPage({ onOpenCustomerView }: QrTentPageProps) {
                 >
                   <Printer className="w-4 h-4" />
                   <span>Print Table Card</span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => void handleCopy()}
-                  className="w-full min-h-[44px] inline-flex items-center justify-center gap-2 px-4 rounded-lg bg-[#1C1C21] border border-white/15 hover:border-[#E2B55A]/50 text-white font-medium text-sm transition-colors cursor-pointer active:scale-[0.98]"
-                >
-                  {copied ? (
-                    <>
-                      <Check className="w-4 h-4 text-[#F2C96B]" />
-                      <span>URL Copied</span>
-                    </>
-                  ) : (
-                    <>
-                      <Copy className="w-4 h-4" />
-                      <span>Copy Customer URL</span>
-                    </>
-                  )}
                 </button>
 
                 <button

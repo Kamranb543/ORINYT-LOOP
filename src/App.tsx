@@ -42,7 +42,7 @@ function buildPath(
 }
 
 function OrinytLoopShell() {
-  const { activeRestaurant, setActiveRestaurantSlug, resetAllDemoData } = useDemoStore();
+  const { activeRestaurant, resetAllDemoData } = useDemoStore();
   const [locationState, setLocationState] = useState<ParsedLocation>(() =>
     typeof window !== 'undefined'
       ? parsePathname(window.location.pathname)
@@ -76,20 +76,6 @@ function OrinytLoopShell() {
     [activeRestaurant?.slug],
   );
 
-  const handleSelectRestaurantSlug = useCallback(
-    (slug: string) => {
-      setActiveRestaurantSlug(slug);
-      if (locationState.route === 'customer') {
-        const nextPath = buildPath('customer', slug);
-        if (typeof window !== 'undefined' && window.location.pathname !== nextPath) {
-          window.history.pushState({}, '', nextPath);
-        }
-        setLocationState({ route: 'customer', slug });
-      }
-    },
-    [locationState.route, setActiveRestaurantSlug],
-  );
-
   const handleAdminSectionChange = useCallback(
     (section: 'overview' | 'settings') => {
       const nextPath = buildPath('admin', activeRestaurant?.slug, section);
@@ -119,10 +105,7 @@ function OrinytLoopShell() {
           transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
         >
           {locationState.route === 'customer' && (
-            <CustomerFlowPage
-              slug={locationState.slug}
-              onSelectRestaurantSlug={handleSelectRestaurantSlug}
-            />
+            <CustomerFlowPage slug={locationState.slug} />
           )}
           {locationState.route === 'qr' && (
             <QrTentPage
