@@ -1,0 +1,6 @@
+{
+  "name": "Orinyt Loop",
+  "description": "Multi-tenant restaurant streak and loyalty live demo featuring Visa-style digital streak cards, printable table QR tents, and a real-time merchant coverflow notification deck.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

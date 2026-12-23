@@ -1,0 +1,196 @@
+{
+  "restaurants": [
+    {
+      "id": "rest-saffron",
+      "slug": "saffron-grill",
+      "name": "Saffron Grill & Shawarma",
+      "tagline": "Wood-fired shawarma & charcoal platters",
+      "location": "Gulberg III, Lahore",
+      "username": "saffron",
+      "password": "demo123",
+      "logoUrl": "",
+      "heroUrl": "/src/assets/images/saffron_grill_hero_1798025730167.jpg",
+      "accentColor": "#D4A044",
+      "currency": "PKR",
+      "codeExpiryDays": 14,
+      "inactiveDays": 10,
+      "walletBalancePkr": 4850,
+      "streakSteps": [
+        { "step": 1, "title": "First Visit", "reward": "Free Mint Margarita" },
+        { "step": 2, "title": "Second Table", "reward": "Free Garlic Fries" },
+        { "step": 3, "title": "Regular Status", "reward": "20% Off Any Platter" },
+        { "step": 4, "title": "Inner Circle", "reward": "Free Loaded Shawarma" },
+        { "step": 5, "title": "Grand Loop", "reward": "Full Charcoal Feast for 2" }
+      ],
+      "stats": {
+        "totalCustomers": 6,
+        "activeCodes": 4,
+        "claimsToday": 1,
+        "inactiveCount": 2
+      }
+    },
+    {
+      "id": "rest-lahori",
+      "slug": "lahori-tikka",
+      "name": "Lahori Tikka House",
+      "tagline": "Heritage seekh kebabs & clay-oven tikka",
+      "location": "DHA Phase 6, Karachi",
+      "username": "lahori",
+      "password": "demo123",
+      "logoUrl": "",
+      "heroUrl": "/src/assets/images/lahori_tikka_hero_1798025730553.jpg",
+      "accentColor": "#C88A3B",
+      "currency": "PKR",
+      "codeExpiryDays": 10,
+      "inactiveDays": 10,
+      "walletBalancePkr": 3200,
+      "streakSteps": [
+        { "step": 1, "title": "Welcome Bite", "reward": "Free Masala Chai" },
+        { "step": 2, "title": "Return Guest", "reward": "Free Garlic Naan Basket" },
+        { "step": 3, "title": "Tandoor Regular", "reward": "15% Off BBQ Handi" },
+        { "step": 4, "title": "Ember VIP", "reward": "Free Chicken Tikka Chest" },
+        { "step": 5, "title": "Master Loop", "reward": "Complimentary Family Platter" }
+      ],
+      "stats": {
+        "totalCustomers": 4,
+        "activeCodes": 3,
+        "claimsToday": 1,
+        "inactiveCount": 1
+      }
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-101",
+      "restaurantId": "rest-saffron",
+      "name": "Hamza Siddiqui",
+      "whatsapp": "0300-4821930",
+      "currentStep": 3,
+      "activeCode": "LP-4821",
+      "status": "active",
+      "lastVisit": "2026-12-23T02:15:00.000Z",
+      "expiresAt": "2027-01-06T02:15:00.000Z",
+      "isUnreadDeck": true,
+      "createdAt": "2026-11-12T13:20:00.000Z"
+    },
+    {
+      "id": "cust-102",
+      "restaurantId": "rest-saffron",
+      "name": "Ayesha Tariq",
+      "whatsapp": "0321-9174625",
+      "currentStep": 4,
+      "activeCode": "LP-7392",
+      "status": "active",
+      "lastVisit": "2026-12-23T03:05:00.000Z",
+      "expiresAt": "2027-01-06T03:05:00.000Z",
+      "isUnreadDeck": true,
+      "createdAt": "2026-10-28T18:45:00.000Z"
+    },
+    {
+      "id": "cust-103",
+      "restaurantId": "rest-saffron",
+      "name": "Bilal Raza",
+      "whatsapp": "0333-6052184",
+      "currentStep": 2,
+      "activeCode": "LP-1940",
+      "status": "claimed",
+      "lastVisit": "2026-12-23T01:40:00.000Z",
+      "expiresAt": "2027-01-06T01:40:00.000Z",
+      "isUnreadDeck": false,
+      "createdAt": "2026-11-29T19:10:00.000Z",
+      "claimedAt": "2026-12-23T01:52:00.000Z"
+    },
+    {
+      "id": "cust-104",
+      "restaurantId": "rest-saffron",
+      "name": "Zainab Mahmood",
+      "whatsapp": "0345-2189403",
+      "currentStep": 5,
+      "activeCode": "LP-8825",
+      "status": "active",
+      "lastVisit": "2026-12-21T16:30:00.000Z",
+      "expiresAt": "2027-01-04T16:30:00.000Z",
+      "isUnreadDeck": true,
+      "createdAt": "2026-09-14T20:05:00.000Z"
+    },
+    {
+      "id": "cust-105",
+      "restaurantId": "rest-saffron",
+      "name": "Usman Farooq",
+      "whatsapp": "0312-7740192",
+      "currentStep": 2,
+      "activeCode": "LP-5107",
+      "status": "inactive",
+      "lastVisit": "2026-12-08T15:00:00.000Z",
+      "expiresAt": "2026-12-22T15:00:00.000Z",
+      "isUnreadDeck": false,
+      "createdAt": "2026-11-18T14:30:00.000Z"
+    },
+    {
+      "id": "cust-106",
+      "restaurantId": "rest-saffron",
+      "name": "Maham Qureshi",
+      "whatsapp": "0301-5538291",
+      "currentStep": 1,
+      "activeCode": "LP-3304",
+      "status": "inactive",
+      "lastVisit": "2026-12-04T21:15:00.000Z",
+      "expiresAt": "2026-12-18T21:15:00.000Z",
+      "isUnreadDeck": false,
+      "createdAt": "2026-12-04T21:15:00.000Z"
+    },
+    {
+      "id": "cust-201",
+      "restaurantId": "rest-lahori",
+      "name": "Saad Kamran",
+      "whatsapp": "0322-8410293",
+      "currentStep": 3,
+      "activeCode": "LP-6419",
+      "status": "active",
+      "lastVisit": "2026-12-23T02:50:00.000Z",
+      "expiresAt": "2027-01-02T02:50:00.000Z",
+      "isUnreadDeck": true,
+      "createdAt": "2026-11-05T19:00:00.000Z"
+    },
+    {
+      "id": "cust-202",
+      "restaurantId": "rest-lahori",
+      "name": "Hira Naveed",
+      "whatsapp": "0304-9921847",
+      "currentStep": 1,
+      "activeCode": "LP-2758",
+      "status": "active",
+      "lastVisit": "2026-12-23T03:18:00.000Z",
+      "expiresAt": "2027-01-02T03:18:00.000Z",
+      "isUnreadDeck": true,
+      "createdAt": "2026-12-23T03:18:00.000Z"
+    },
+    {
+      "id": "cust-203",
+      "restaurantId": "rest-lahori",
+      "name": "Danish Akram",
+      "whatsapp": "0331-4109823",
+      "currentStep": 4,
+      "activeCode": "LP-9034",
+      "status": "claimed",
+      "lastVisit": "2026-12-23T00:45:00.000Z",
+      "expiresAt": "2027-01-02T00:45:00.000Z",
+      "isUnreadDeck": false,
+      "createdAt": "2026-10-12T20:20:00.000Z",
+      "claimedAt": "2026-12-23T01:02:00.000Z"
+    },
+    {
+      "id": "cust-204",
+      "restaurantId": "rest-lahori",
+      "name": "Fatima Javed",
+      "whatsapp": "0315-6283741",
+      "currentStep": 2,
+      "activeCode": "LP-4490",
+      "status": "inactive",
+      "lastVisit": "2026-12-06T17:45:00.000Z",
+      "expiresAt": "2026-12-16T17:45:00.000Z",
+      "isUnreadDeck": false,
+      "createdAt": "2026-11-20T18:10:00.000Z"
+    }
+  ]
+}
